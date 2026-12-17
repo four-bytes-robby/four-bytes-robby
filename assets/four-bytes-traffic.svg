@@ -7,79 +7,81 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" width="839" height="431" rx="8"/>
 <text class="t1 h" x="24" y="30">four-bytes · open source · last 14 days</text>
-<text class="t3 sm" x="816" y="30" text-anchor="end">28 public repos · updated 15.12.2026 UTC</text>
+<text class="t3 sm" x="816" y="30" text-anchor="end">28 public repos · updated 16.12.2026 UTC</text>
 <text class="t2" x="24" y="62">Repository views</text>
-<text class="t1 hero" x="24" y="98">207</text>
+<text class="t1 hero" x="24" y="98">101</text>
 <line class="ax" x1="24" y1="205" x2="256" y2="205"/>
-<path class="s1" d="M25.0,205 V124.0 Q25.0,120.0 29.0,120.0 H35.6 Q39.6,120.0 39.6,124.0 V205 Z"><title>02.12.: 124 views</title></path>
-<text class="t2 sm" x="32.3" y="115.0" text-anchor="middle">124</text>
-<path class="s1" d="M41.6,205 V195.3 Q41.6,191.3 45.6,191.3 H52.1 Q56.1,191.3 56.1,195.3 V205 Z"><title>03.12.: 20 views</title></path>
-<path class="s1" d="M58.1,205 V204.2 Q58.1,200.2 62.1,200.2 H68.7 Q72.7,200.2 72.7,204.2 V205 Z"><title>04.12.: 7 views</title></path>
-<path class="s1" d="M74.7,205 V204.2 Q74.7,200.2 78.7,200.2 H85.3 Q89.3,200.2 89.3,204.2 V205 Z"><title>05.12.: 7 views</title></path>
-<path class="s1" d="M91.3,205 V205.0 Q91.3,204.3 92.0,204.3 H105.2 Q105.9,204.3 105.9,205.0 V205 Z"><title>06.12.: 1 views</title></path>
-<path class="s1" d="M107.9,205 V200.8 Q107.9,196.8 111.9,196.8 H118.4 Q122.4,196.8 122.4,200.8 V205 Z"><title>07.12.: 12 views</title></path>
-<path class="s1" d="M124.4,205 V204.2 Q124.4,200.2 128.4,200.2 H135.0 Q139.0,200.2 139.0,204.2 V205 Z"><title>08.12.: 7 views</title></path>
-<path class="s1" d="M141.0,205 V200.1 Q141.0,196.1 145.0,196.1 H151.6 Q155.6,196.1 155.6,200.1 V205 Z"><title>09.12.: 13 views</title></path>
-<path class="s1" d="M157.6,205 V205.0 Q157.6,201.6 161.0,201.6 H168.7 Q172.1,201.6 172.1,205.0 V205 Z"><title>10.12.: 5 views</title></path>
-<path class="s1" d="M174.1,205 V205.0 Q174.1,201.6 177.6,201.6 H185.3 Q188.7,201.6 188.7,205.0 V205 Z"><title>11.12.: 5 views</title></path>
-<path class="s1" d="M190.7,205 V204.9 Q190.7,200.9 194.7,200.9 H201.3 Q205.3,200.9 205.3,204.9 V205 Z"><title>12.12.: 6 views</title></path>
-<text class="t3 sm" x="24" y="221">02.12.</text><text class="t3 sm" x="256" y="221" text-anchor="end">13.12.</text>
+<path class="s1" d="M25.0,205 V124.0 Q25.0,120.0 29.0,120.0 H35.6 Q39.6,120.0 39.6,124.0 V205 Z"><title>03.12.: 20 views</title></path>
+<text class="t2 sm" x="32.3" y="115.0" text-anchor="middle">20</text>
+<path class="s1" d="M41.6,205 V179.3 Q41.6,175.3 45.6,175.3 H52.1 Q56.1,175.3 56.1,179.3 V205 Z"><title>04.12.: 7 views</title></path>
+<path class="s1" d="M58.1,205 V179.3 Q58.1,175.3 62.1,175.3 H68.7 Q72.7,175.3 72.7,179.3 V205 Z"><title>05.12.: 7 views</title></path>
+<path class="s1" d="M74.7,205 V204.8 Q74.7,200.8 78.7,200.8 H85.3 Q89.3,200.8 89.3,204.8 V205 Z"><title>06.12.: 1 views</title></path>
+<path class="s1" d="M91.3,205 V158.0 Q91.3,154.0 95.3,154.0 H101.9 Q105.9,154.0 105.9,158.0 V205 Z"><title>07.12.: 12 views</title></path>
+<path class="s1" d="M107.9,205 V179.3 Q107.9,175.3 111.9,175.3 H118.4 Q122.4,175.3 122.4,179.3 V205 Z"><title>08.12.: 7 views</title></path>
+<path class="s1" d="M124.4,205 V153.8 Q124.4,149.8 128.4,149.8 H135.0 Q139.0,149.8 139.0,153.8 V205 Z"><title>09.12.: 13 views</title></path>
+<path class="s1" d="M141.0,205 V187.8 Q141.0,183.8 145.0,183.8 H151.6 Q155.6,183.8 155.6,187.8 V205 Z"><title>10.12.: 5 views</title></path>
+<path class="s1" d="M157.6,205 V187.8 Q157.6,183.8 161.6,183.8 H168.1 Q172.1,183.8 172.1,187.8 V205 Z"><title>11.12.: 5 views</title></path>
+<path class="s1" d="M174.1,205 V183.5 Q174.1,179.5 178.1,179.5 H184.7 Q188.7,179.5 188.7,183.5 V205 Z"><title>12.12.: 6 views</title></path>
+<path class="s1" d="M207.3,205 V166.5 Q207.3,162.5 211.3,162.5 H217.9 Q221.9,162.5 221.9,166.5 V205 Z"><title>14.12.: 10 views</title></path>
+<path class="s1" d="M223.9,205 V175.0 Q223.9,171.0 227.9,171.0 H234.4 Q238.4,171.0 238.4,175.0 V205 Z"><title>15.12.: 8 views</title></path>
+<text class="t3 sm" x="24" y="221">03.12.</text><text class="t3 sm" x="256" y="221" text-anchor="end">15.12.</text>
 <text class="t2" x="304" y="62">Git clones</text>
-<text class="t1 hero" x="304" y="98">2,255</text>
+<text class="t1 hero" x="304" y="98">1,983</text>
 <line class="ax" x1="304" y1="205" x2="536" y2="205"/>
-<path class="s2" d="M305.0,205 V146.6 Q305.0,142.6 309.0,142.6 H315.6 Q319.6,142.6 319.6,146.6 V205 Z"><title>02.12.: 345 clones</title></path>
-<path class="s2" d="M321.6,205 V124.0 Q321.6,120.0 325.6,120.0 H332.1 Q336.1,120.0 336.1,124.0 V205 Z"><title>03.12.: 470 clones</title></path>
-<text class="t2 sm" x="328.9" y="115.0" text-anchor="middle">470</text>
-<path class="s2" d="M338.1,205 V178.8 Q338.1,174.8 342.1,174.8 H348.7 Q352.7,174.8 352.7,178.8 V205 Z"><title>04.12.: 167 clones</title></path>
-<path class="s2" d="M354.7,205 V194.2 Q354.7,190.2 358.7,190.2 H365.3 Q369.3,190.2 369.3,194.2 V205 Z"><title>05.12.: 82 clones</title></path>
-<path class="s2" d="M371.3,205 V197.6 Q371.3,193.6 375.3,193.6 H381.9 Q385.9,193.6 385.9,197.6 V205 Z"><title>06.12.: 63 clones</title></path>
-<path class="s2" d="M387.9,205 V173.0 Q387.9,169.0 391.9,169.0 H398.4 Q402.4,169.0 402.4,173.0 V205 Z"><title>07.12.: 199 clones</title></path>
-<path class="s2" d="M404.4,205 V178.4 Q404.4,174.4 408.4,174.4 H415.0 Q419.0,174.4 419.0,178.4 V205 Z"><title>08.12.: 169 clones</title></path>
-<path class="s2" d="M421.0,205 V177.9 Q421.0,173.9 425.0,173.9 H431.6 Q435.6,173.9 435.6,177.9 V205 Z"><title>09.12.: 172 clones</title></path>
-<path class="s2" d="M437.6,205 V177.0 Q437.6,173.0 441.6,173.0 H448.1 Q452.1,173.0 452.1,177.0 V205 Z"><title>10.12.: 177 clones</title></path>
-<path class="s2" d="M454.1,205 V163.6 Q454.1,159.6 458.1,159.6 H464.7 Q468.7,159.6 468.7,163.6 V205 Z"><title>11.12.: 251 clones</title></path>
-<path class="s2" d="M470.7,205 V186.9 Q470.7,182.9 474.7,182.9 H481.3 Q485.3,182.9 485.3,186.9 V205 Z"><title>12.12.: 122 clones</title></path>
-<path class="s2" d="M487.3,205 V202.1 Q487.3,198.1 491.3,198.1 H497.9 Q501.9,198.1 501.9,202.1 V205 Z"><title>13.12.: 38 clones</title></path>
-<text class="t3 sm" x="304" y="221">02.12.</text><text class="t3 sm" x="536" y="221" text-anchor="end">13.12.</text>
+<path class="s2" d="M305.0,205 V124.0 Q305.0,120.0 309.0,120.0 H315.6 Q319.6,120.0 319.6,124.0 V205 Z"><title>03.12.: 470 clones</title></path>
+<text class="t2 sm" x="312.3" y="115.0" text-anchor="middle">470</text>
+<path class="s2" d="M321.6,205 V178.8 Q321.6,174.8 325.6,174.8 H332.1 Q336.1,174.8 336.1,178.8 V205 Z"><title>04.12.: 167 clones</title></path>
+<path class="s2" d="M338.1,205 V194.2 Q338.1,190.2 342.1,190.2 H348.7 Q352.7,190.2 352.7,194.2 V205 Z"><title>05.12.: 82 clones</title></path>
+<path class="s2" d="M354.7,205 V197.6 Q354.7,193.6 358.7,193.6 H365.3 Q369.3,193.6 369.3,197.6 V205 Z"><title>06.12.: 63 clones</title></path>
+<path class="s2" d="M371.3,205 V173.0 Q371.3,169.0 375.3,169.0 H381.9 Q385.9,169.0 385.9,173.0 V205 Z"><title>07.12.: 199 clones</title></path>
+<path class="s2" d="M387.9,205 V178.4 Q387.9,174.4 391.9,174.4 H398.4 Q402.4,174.4 402.4,178.4 V205 Z"><title>08.12.: 169 clones</title></path>
+<path class="s2" d="M404.4,205 V177.9 Q404.4,173.9 408.4,173.9 H415.0 Q419.0,173.9 419.0,177.9 V205 Z"><title>09.12.: 172 clones</title></path>
+<path class="s2" d="M421.0,205 V177.0 Q421.0,173.0 425.0,173.0 H431.6 Q435.6,173.0 435.6,177.0 V205 Z"><title>10.12.: 177 clones</title></path>
+<path class="s2" d="M437.6,205 V163.6 Q437.6,159.6 441.6,159.6 H448.1 Q452.1,159.6 452.1,163.6 V205 Z"><title>11.12.: 251 clones</title></path>
+<path class="s2" d="M454.1,205 V186.9 Q454.1,182.9 458.1,182.9 H464.7 Q468.7,182.9 468.7,186.9 V205 Z"><title>12.12.: 122 clones</title></path>
+<path class="s2" d="M470.7,205 V202.1 Q470.7,198.1 474.7,198.1 H481.3 Q485.3,198.1 485.3,202.1 V205 Z"><title>13.12.: 38 clones</title></path>
+<path class="s2" d="M487.3,205 V202.1 Q487.3,198.1 491.3,198.1 H497.9 Q501.9,198.1 501.9,202.1 V205 Z"><title>14.12.: 38 clones</title></path>
+<path class="s2" d="M503.9,205 V202.7 Q503.9,198.7 507.9,198.7 H514.4 Q518.4,198.7 518.4,202.7 V205 Z"><title>15.12.: 35 clones</title></path>
+<text class="t3 sm" x="304" y="221">03.12.</text><text class="t3 sm" x="536" y="221" text-anchor="end">15.12.</text>
 <text class="t2" x="584" y="62">Packagist downloads</text>
-<text class="t1 hero" x="584" y="98">33</text>
+<text class="t1 hero" x="584" y="98">28</text>
 <line class="ax" x1="584" y1="205" x2="816" y2="205"/>
-<path class="s3" d="M585.0,205 V124.0 Q585.0,120.0 589.0,120.0 H595.6 Q599.6,120.0 599.6,124.0 V205 Z"><title>02.12.: 11 downloads</title></path>
-<text class="t2 sm" x="592.3" y="115.0" text-anchor="middle">11</text>
-<path class="s3" d="M601.6,205 V193.5 Q601.6,189.5 605.6,189.5 H612.1 Q616.1,189.5 616.1,193.5 V205 Z"><title>03.12.: 2 downloads</title></path>
-<path class="s3" d="M634.7,205 V193.5 Q634.7,189.5 638.7,189.5 H645.3 Q649.3,189.5 649.3,193.5 V205 Z"><title>05.12.: 2 downloads</title></path>
-<path class="s3" d="M667.9,205 V178.1 Q667.9,174.1 671.9,174.1 H678.4 Q682.4,174.1 682.4,178.1 V205 Z"><title>07.12.: 4 downloads</title></path>
-<path class="s3" d="M701.0,205 V162.6 Q701.0,158.6 705.0,158.6 H711.6 Q715.6,158.6 715.6,162.6 V205 Z"><title>09.12.: 6 downloads</title></path>
-<path class="s3" d="M717.6,205 V178.1 Q717.6,174.1 721.6,174.1 H728.1 Q732.1,174.1 732.1,178.1 V205 Z"><title>10.12.: 4 downloads</title></path>
-<path class="s3" d="M750.7,205 V178.1 Q750.7,174.1 754.7,174.1 H761.3 Q765.3,174.1 765.3,178.1 V205 Z"><title>12.12.: 4 downloads</title></path>
-<text class="t3 sm" x="584" y="221">02.12.</text><text class="t3 sm" x="816" y="221" text-anchor="end">14.12.</text>
+<path class="s3" d="M585.0,205 V180.7 Q585.0,176.7 589.0,176.7 H595.6 Q599.6,176.7 599.6,180.7 V205 Z"><title>03.12.: 2 downloads</title></path>
+<path class="s3" d="M618.1,205 V180.7 Q618.1,176.7 622.1,176.7 H628.7 Q632.7,176.7 632.7,180.7 V205 Z"><title>05.12.: 2 downloads</title></path>
+<path class="s3" d="M651.3,205 V152.3 Q651.3,148.3 655.3,148.3 H661.9 Q665.9,148.3 665.9,152.3 V205 Z"><title>07.12.: 4 downloads</title></path>
+<path class="s3" d="M684.4,205 V124.0 Q684.4,120.0 688.4,120.0 H695.0 Q699.0,120.0 699.0,124.0 V205 Z"><title>09.12.: 6 downloads</title></path>
+<text class="t2 sm" x="691.7" y="115.0" text-anchor="middle">6</text>
+<path class="s3" d="M701.0,205 V152.3 Q701.0,148.3 705.0,148.3 H711.6 Q715.6,148.3 715.6,152.3 V205 Z"><title>10.12.: 4 downloads</title></path>
+<path class="s3" d="M734.1,205 V152.3 Q734.1,148.3 738.1,148.3 H744.7 Q748.7,148.3 748.7,152.3 V205 Z"><title>12.12.: 4 downloads</title></path>
+<path class="s3" d="M783.9,205 V124.0 Q783.9,120.0 787.9,120.0 H794.4 Q798.4,120.0 798.4,124.0 V205 Z"><title>15.12.: 6 downloads</title></path>
+<text class="t3 sm" x="584" y="221">03.12.</text><text class="t3 sm" x="816" y="221" text-anchor="end">15.12.</text>
 <text class="t2" x="24" y="252">Commits · public + private</text>
-<text class="t1 hero" x="24" y="288">706</text>
-<text class="t2 sm" x="256" y="288" text-anchor="end">+228,214 / −28,406 lines</text>
+<text class="t1 hero" x="24" y="288">707</text>
+<text class="t2 sm" x="256" y="288" text-anchor="end">+217,874 / −20,614 lines</text>
 <line class="ax" x1="24" y1="395" x2="256" y2="395"/>
-<path class="s4" d="M25.0,395 V360.9 Q25.0,356.9 29.0,356.9 H35.6 Q39.6,356.9 39.6,360.9 V395 Z"><title>02.12.: 65 commits</title></path>
-<path class="s4" d="M41.6,395 V375.0 Q41.6,371.0 45.6,371.0 H52.1 Q56.1,371.0 56.1,375.0 V395 Z"><title>03.12.: 41 commits</title></path>
-<path class="s4" d="M58.1,395 V395.0 Q58.1,393.8 59.3,393.8 H71.5 Q72.7,393.8 72.7,395.0 V395 Z"><title>04.12.: 2 commits</title></path>
-<path class="s4" d="M107.9,395 V382.6 Q107.9,378.6 111.9,378.6 H118.4 Q122.4,378.6 122.4,382.6 V395 Z"><title>07.12.: 28 commits</title></path>
-<path class="s4" d="M124.4,395 V388.4 Q124.4,384.4 128.4,384.4 H135.0 Q139.0,384.4 139.0,388.4 V395 Z"><title>08.12.: 18 commits</title></path>
-<path class="s4" d="M141.0,395 V379.1 Q141.0,375.1 145.0,375.1 H151.6 Q155.6,375.1 155.6,379.1 V395 Z"><title>09.12.: 34 commits</title></path>
-<path class="s4" d="M157.6,395 V374.4 Q157.6,370.4 161.6,370.4 H168.1 Q172.1,370.4 172.1,374.4 V395 Z"><title>10.12.: 42 commits</title></path>
-<path class="s4" d="M174.1,395 V359.7 Q174.1,355.7 178.1,355.7 H184.7 Q188.7,355.7 188.7,359.7 V395 Z"><title>11.12.: 67 commits</title></path>
-<path class="s4" d="M190.7,395 V368.5 Q190.7,364.5 194.7,364.5 H201.3 Q205.3,364.5 205.3,368.5 V395 Z"><title>12.12.: 52 commits</title></path>
-<path class="s4" d="M207.3,395 V314.0 Q207.3,310.0 211.3,310.0 H217.9 Q221.9,310.0 221.9,314.0 V395 Z"><title>13.12.: 145 commits</title></path>
-<text class="t2 sm" x="214.6" y="305.0" text-anchor="middle">145</text>
-<path class="s4" d="M223.9,395 V316.9 Q223.9,312.9 227.9,312.9 H234.4 Q238.4,312.9 238.4,316.9 V395 Z"><title>14.12.: 140 commits</title></path>
-<path class="s4" d="M240.4,395 V356.8 Q240.4,352.8 244.4,352.8 H251.0 Q255.0,352.8 255.0,356.8 V395 Z"><title>15.12.: 72 commits</title></path>
-<text class="t3 sm" x="24" y="411">02.12.</text><text class="t3 sm" x="256" y="411" text-anchor="end">15.12.</text>
+<path class="s4" d="M25.0,395 V375.0 Q25.0,371.0 29.0,371.0 H35.6 Q39.6,371.0 39.6,375.0 V395 Z"><title>03.12.: 41 commits</title></path>
+<path class="s4" d="M41.6,395 V395.0 Q41.6,393.8 42.7,393.8 H55.0 Q56.1,393.8 56.1,395.0 V395 Z"><title>04.12.: 2 commits</title></path>
+<path class="s4" d="M91.3,395 V382.6 Q91.3,378.6 95.3,378.6 H101.9 Q105.9,378.6 105.9,382.6 V395 Z"><title>07.12.: 28 commits</title></path>
+<path class="s4" d="M107.9,395 V388.4 Q107.9,384.4 111.9,384.4 H118.4 Q122.4,384.4 122.4,388.4 V395 Z"><title>08.12.: 18 commits</title></path>
+<path class="s4" d="M124.4,395 V379.1 Q124.4,375.1 128.4,375.1 H135.0 Q139.0,375.1 139.0,379.1 V395 Z"><title>09.12.: 34 commits</title></path>
+<path class="s4" d="M141.0,395 V374.4 Q141.0,370.4 145.0,370.4 H151.6 Q155.6,370.4 155.6,374.4 V395 Z"><title>10.12.: 42 commits</title></path>
+<path class="s4" d="M157.6,395 V359.7 Q157.6,355.7 161.6,355.7 H168.1 Q172.1,355.7 172.1,359.7 V395 Z"><title>11.12.: 67 commits</title></path>
+<path class="s4" d="M174.1,395 V368.5 Q174.1,364.5 178.1,364.5 H184.7 Q188.7,364.5 188.7,368.5 V395 Z"><title>12.12.: 52 commits</title></path>
+<path class="s4" d="M190.7,395 V314.0 Q190.7,310.0 194.7,310.0 H201.3 Q205.3,310.0 205.3,314.0 V395 Z"><title>13.12.: 145 commits</title></path>
+<text class="t2 sm" x="198.0" y="305.0" text-anchor="middle">145</text>
+<path class="s4" d="M207.3,395 V316.3 Q207.3,312.3 211.3,312.3 H217.9 Q221.9,312.3 221.9,316.3 V395 Z"><title>14.12.: 141 commits</title></path>
+<path class="s4" d="M223.9,395 V356.8 Q223.9,352.8 227.9,352.8 H234.4 Q238.4,352.8 238.4,356.8 V395 Z"><title>15.12.: 72 commits</title></path>
+<path class="s4" d="M240.4,395 V360.9 Q240.4,356.9 244.4,356.9 H251.0 Q255.0,356.9 255.0,360.9 V395 Z"><title>16.12.: 65 commits</title></path>
+<text class="t3 sm" x="24" y="411">03.12.</text><text class="t3 sm" x="256" y="411" text-anchor="end">16.12.</text>
 <text class="t2" x="304" y="252">Most viewed repositories</text>
-<text class="t1" x="304" y="286" font-size="13">1. four-opencode-plugin-lib</text>
+<text class="t1" x="304" y="286" font-size="13">1. turbo-tui</text>
 <rect class="s1" x="304" y="292" width="252.0" height="6" rx="3"/>
-<text class="t2 sm" x="816" y="286" text-anchor="end">50 views · 191 clones</text>
+<text class="t2 sm" x="816" y="286" text-anchor="end">18 views · 25 clones</text>
 <text class="t1" x="304" y="322" font-size="13">2. four-opencode-brain</text>
-<rect class="s1" x="304" y="328" width="126.0" height="6" rx="3"/>
-<text class="t2 sm" x="816" y="322" text-anchor="end">25 views · 373 clones</text>
-<text class="t1" x="304" y="358" font-size="13">3. four-opencode-jira</text>
-<rect class="s1" x="304" y="364" width="115.9" height="6" rx="3"/>
-<text class="t2 sm" x="816" y="358" text-anchor="end">23 views · 333 clones</text>
+<rect class="s1" x="304" y="328" width="238.0" height="6" rx="3"/>
+<text class="t2 sm" x="816" y="322" text-anchor="end">17 views · 292 clones</text>
+<text class="t1" x="304" y="358" font-size="13">3. four-opencode-anonymizer</text>
+<rect class="s1" x="304" y="364" width="168.0" height="6" rx="3"/>
+<text class="t2 sm" x="816" y="358" text-anchor="end">12 views · 16 clones</text>
 </svg>
 
